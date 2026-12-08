@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task1</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-[#f1f5f9]">
+    <h1 class="text-center text-3xl font-bold text-blue-900 font-[Copperplate]">Employee Management System</h1>
+    <p class="text-center">Manage your employee details</p>
+    <div class="p-8 bg-white ml-30 mr-30 mt-10 rounded-sm">
+        <h3 class="text-2xl font-bold text-blue-900 font-[Copperplate]">Add Employee</h3>
+        <div id="userForm" class="grid grid-cols-2 gap-4 mt-7 rounded-sm">
+            <div><input type="text" class="w-full h-full border border-gray-300 p-2 rounded-sm"
+                    placeholder="Employee Name" id="nameInput" required></div>
+            <div><input type="email" class="w-full h-full border border-gray-300 p-2 rounded-sm"
+                    placeholder="Email Address" id="emailInput" required></div>
+            <div><input type="text" class="w-full h-full border border-gray-300 p-2 rounded-sm" placeholder="Phone"
+                    id="phoneInput"></div>
+            <div><input type="text" class="w-full h-full border border-gray-300 p-2 rounded-sm" placeholder="Website"
+                    id="websiteInput">
+            </div>
+            <button id="addEmp" onclick="createUser()" type="button"
+                class="w-full bg-[#225CCF] p-2 rounded-sm text-white mt-4 text-center font-bold active:bg-red-800">
+                Add Employee
+            </button>
+            <button id="updateButton" onclick="updataData()" type="button"
+                class="bg-[#225CCF] p-2 rounded-sm text-white mt-4 text-center font-bold active:bg-red-800 hidden w-full">
+                Update Employee Data
+            </button>
+        </div>
+
+    </div>
+    <div class="p-8 bg-white ml-30 mr-30 mt-10 rounded-sm">
+        <h3 class="text-2xl font-bold text-blue-900 font-[Copperplate]">Employee List</h3>
+        <p>Manage your employee Details</p>
+        <div class="mt-7 rounded-sm">
+            <table class="w-full table-auto">
+                <thead class="bg-black text-white p-2 w-full">
+                    <tr id="rowData">
+                        <th id="id" class="p-3 font-[Copperplate] text-lg">ID</th>
+                        <th id="name" class="p-3 font-[Copperplate] text-lg">Name</th>
+                        <th id="email" class="p-3 font-[Copperplate] text-lg">Email</th>
+                        <th id="phone" class="p-3 font-[Copperplate] text-lg">Phone</th>
+                        <th id="website" class="p-3 font-[Copperplate] text-lg">Website</th>
+                        <th id="action" class="p-3 font-[Copperplate] text-lg">Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="usersData" class="divide-y divide-gray-500 mt-4 text-center">
+
+                </tbody>
+            </table>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
